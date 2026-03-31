@@ -1,0 +1,859 @@
+{
+    "id": "t_69bbd7b4061b4",
+    "name": "taca",
+    "slug": "taca-61b4",
+    "status": "active",
+    "format": "groups_knockout",
+    "teams_count": 24,
+    "groups_count": 6,
+    "qualifiers_per_group": 2,
+    "best_thirds": 4,
+    "cover_image": null,
+    "created_at": "2026-03-19 12:02:12",
+    "updated_at": "2026-03-19 12:03:14",
+    "teams": [
+        {
+            "id": "team_69bbd7b406221",
+            "name": "Sporting",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406228",
+            "name": "Equipa 2",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406229",
+            "name": "Equipa 3",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40622a",
+            "name": "Equipa 4",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40622b",
+            "name": "Equipa 5",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40622c",
+            "name": "Equipa 6",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40622d",
+            "name": "Equipa 7",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40622e",
+            "name": "Equipa 8",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40622f",
+            "name": "Equipa 9",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406230",
+            "name": "Equipa 10",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406231",
+            "name": "Equipa 11",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406232",
+            "name": "Equipa 12",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406233",
+            "name": "Equipa 13",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406234",
+            "name": "Equipa 14",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406235",
+            "name": "Equipa 15",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406236",
+            "name": "Equipa 16",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406237",
+            "name": "Equipa 17",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40623a",
+            "name": "Equipa 18",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40623b",
+            "name": "Equipa 19",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40623c",
+            "name": "Equipa 20",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40623d",
+            "name": "Equipa 21",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40623e",
+            "name": "Equipa 22",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b40623f",
+            "name": "Equipa 23",
+            "logo": null
+        },
+        {
+            "id": "team_69bbd7b406240",
+            "name": "Equipa 24",
+            "logo": null
+        }
+    ],
+    "groups": [
+        {
+            "name": "Grupo A",
+            "letter": "A",
+            "team_ids": [
+                "team_69bbd7b406221",
+                "team_69bbd7b406228",
+                "team_69bbd7b406229",
+                "team_69bbd7b40622a"
+            ],
+            "matches": [
+                {
+                    "id": "m_69bbd7b40624e",
+                    "type": "group",
+                    "group": "A",
+                    "round": "Jornada",
+                    "matchday": 1,
+                    "home_team_id": "team_69bbd7b406221",
+                    "away_team_id": "team_69bbd7b406228",
+                    "home_score": 2,
+                    "away_score": 1,
+                    "played": true
+                },
+                {
+                    "id": "m_69bbd7b406252",
+                    "type": "group",
+                    "group": "A",
+                    "round": "Jornada",
+                    "matchday": 2,
+                    "home_team_id": "team_69bbd7b406221",
+                    "away_team_id": "team_69bbd7b406229",
+                    "home_score": 4,
+                    "away_score": 3,
+                    "played": true
+                },
+                {
+                    "id": "m_69bbd7b406253",
+                    "type": "group",
+                    "group": "A",
+                    "round": "Jornada",
+                    "matchday": 3,
+                    "home_team_id": "team_69bbd7b406221",
+                    "away_team_id": "team_69bbd7b40622a",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406254",
+                    "type": "group",
+                    "group": "A",
+                    "round": "Jornada",
+                    "matchday": 4,
+                    "home_team_id": "team_69bbd7b406228",
+                    "away_team_id": "team_69bbd7b406229",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406255",
+                    "type": "group",
+                    "group": "A",
+                    "round": "Jornada",
+                    "matchday": 5,
+                    "home_team_id": "team_69bbd7b406228",
+                    "away_team_id": "team_69bbd7b40622a",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406256",
+                    "type": "group",
+                    "group": "A",
+                    "round": "Jornada",
+                    "matchday": 6,
+                    "home_team_id": "team_69bbd7b406229",
+                    "away_team_id": "team_69bbd7b40622a",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                }
+            ]
+        },
+        {
+            "name": "Grupo B",
+            "letter": "B",
+            "team_ids": [
+                "team_69bbd7b40622b",
+                "team_69bbd7b40622c",
+                "team_69bbd7b40622d",
+                "team_69bbd7b40622e"
+            ],
+            "matches": [
+                {
+                    "id": "m_69bbd7b40625e",
+                    "type": "group",
+                    "group": "B",
+                    "round": "Jornada",
+                    "matchday": 1,
+                    "home_team_id": "team_69bbd7b40622b",
+                    "away_team_id": "team_69bbd7b40622c",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406260",
+                    "type": "group",
+                    "group": "B",
+                    "round": "Jornada",
+                    "matchday": 2,
+                    "home_team_id": "team_69bbd7b40622b",
+                    "away_team_id": "team_69bbd7b40622d",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406261",
+                    "type": "group",
+                    "group": "B",
+                    "round": "Jornada",
+                    "matchday": 3,
+                    "home_team_id": "team_69bbd7b40622b",
+                    "away_team_id": "team_69bbd7b40622e",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406262",
+                    "type": "group",
+                    "group": "B",
+                    "round": "Jornada",
+                    "matchday": 4,
+                    "home_team_id": "team_69bbd7b40622c",
+                    "away_team_id": "team_69bbd7b40622d",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406263",
+                    "type": "group",
+                    "group": "B",
+                    "round": "Jornada",
+                    "matchday": 5,
+                    "home_team_id": "team_69bbd7b40622c",
+                    "away_team_id": "team_69bbd7b40622e",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406264",
+                    "type": "group",
+                    "group": "B",
+                    "round": "Jornada",
+                    "matchday": 6,
+                    "home_team_id": "team_69bbd7b40622d",
+                    "away_team_id": "team_69bbd7b40622e",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                }
+            ]
+        },
+        {
+            "name": "Grupo C",
+            "letter": "C",
+            "team_ids": [
+                "team_69bbd7b40622f",
+                "team_69bbd7b406230",
+                "team_69bbd7b406231",
+                "team_69bbd7b406232"
+            ],
+            "matches": [
+                {
+                    "id": "m_69bbd7b406268",
+                    "type": "group",
+                    "group": "C",
+                    "round": "Jornada",
+                    "matchday": 1,
+                    "home_team_id": "team_69bbd7b40622f",
+                    "away_team_id": "team_69bbd7b406230",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40626a",
+                    "type": "group",
+                    "group": "C",
+                    "round": "Jornada",
+                    "matchday": 2,
+                    "home_team_id": "team_69bbd7b40622f",
+                    "away_team_id": "team_69bbd7b406231",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40626b",
+                    "type": "group",
+                    "group": "C",
+                    "round": "Jornada",
+                    "matchday": 3,
+                    "home_team_id": "team_69bbd7b40622f",
+                    "away_team_id": "team_69bbd7b406232",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40626c",
+                    "type": "group",
+                    "group": "C",
+                    "round": "Jornada",
+                    "matchday": 4,
+                    "home_team_id": "team_69bbd7b406230",
+                    "away_team_id": "team_69bbd7b406231",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40626d",
+                    "type": "group",
+                    "group": "C",
+                    "round": "Jornada",
+                    "matchday": 5,
+                    "home_team_id": "team_69bbd7b406230",
+                    "away_team_id": "team_69bbd7b406232",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40626e",
+                    "type": "group",
+                    "group": "C",
+                    "round": "Jornada",
+                    "matchday": 6,
+                    "home_team_id": "team_69bbd7b406231",
+                    "away_team_id": "team_69bbd7b406232",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                }
+            ]
+        },
+        {
+            "name": "Grupo D",
+            "letter": "D",
+            "team_ids": [
+                "team_69bbd7b406233",
+                "team_69bbd7b406234",
+                "team_69bbd7b406235",
+                "team_69bbd7b406236"
+            ],
+            "matches": [
+                {
+                    "id": "m_69bbd7b406272",
+                    "type": "group",
+                    "group": "D",
+                    "round": "Jornada",
+                    "matchday": 1,
+                    "home_team_id": "team_69bbd7b406233",
+                    "away_team_id": "team_69bbd7b406234",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406273",
+                    "type": "group",
+                    "group": "D",
+                    "round": "Jornada",
+                    "matchday": 2,
+                    "home_team_id": "team_69bbd7b406233",
+                    "away_team_id": "team_69bbd7b406235",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406274",
+                    "type": "group",
+                    "group": "D",
+                    "round": "Jornada",
+                    "matchday": 3,
+                    "home_team_id": "team_69bbd7b406233",
+                    "away_team_id": "team_69bbd7b406236",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406275",
+                    "type": "group",
+                    "group": "D",
+                    "round": "Jornada",
+                    "matchday": 4,
+                    "home_team_id": "team_69bbd7b406234",
+                    "away_team_id": "team_69bbd7b406235",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406276",
+                    "type": "group",
+                    "group": "D",
+                    "round": "Jornada",
+                    "matchday": 5,
+                    "home_team_id": "team_69bbd7b406234",
+                    "away_team_id": "team_69bbd7b406236",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406277",
+                    "type": "group",
+                    "group": "D",
+                    "round": "Jornada",
+                    "matchday": 6,
+                    "home_team_id": "team_69bbd7b406235",
+                    "away_team_id": "team_69bbd7b406236",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                }
+            ]
+        },
+        {
+            "name": "Grupo E",
+            "letter": "E",
+            "team_ids": [
+                "team_69bbd7b406237",
+                "team_69bbd7b40623a",
+                "team_69bbd7b40623b",
+                "team_69bbd7b40623c"
+            ],
+            "matches": [
+                {
+                    "id": "m_69bbd7b40627a",
+                    "type": "group",
+                    "group": "E",
+                    "round": "Jornada",
+                    "matchday": 1,
+                    "home_team_id": "team_69bbd7b406237",
+                    "away_team_id": "team_69bbd7b40623a",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40627b",
+                    "type": "group",
+                    "group": "E",
+                    "round": "Jornada",
+                    "matchday": 2,
+                    "home_team_id": "team_69bbd7b406237",
+                    "away_team_id": "team_69bbd7b40623b",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40627c",
+                    "type": "group",
+                    "group": "E",
+                    "round": "Jornada",
+                    "matchday": 3,
+                    "home_team_id": "team_69bbd7b406237",
+                    "away_team_id": "team_69bbd7b40623c",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40627d",
+                    "type": "group",
+                    "group": "E",
+                    "round": "Jornada",
+                    "matchday": 4,
+                    "home_team_id": "team_69bbd7b40623a",
+                    "away_team_id": "team_69bbd7b40623b",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40627e",
+                    "type": "group",
+                    "group": "E",
+                    "round": "Jornada",
+                    "matchday": 5,
+                    "home_team_id": "team_69bbd7b40623a",
+                    "away_team_id": "team_69bbd7b40623c",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40627f",
+                    "type": "group",
+                    "group": "E",
+                    "round": "Jornada",
+                    "matchday": 6,
+                    "home_team_id": "team_69bbd7b40623b",
+                    "away_team_id": "team_69bbd7b40623c",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                }
+            ]
+        },
+        {
+            "name": "Grupo F",
+            "letter": "F",
+            "team_ids": [
+                "team_69bbd7b40623d",
+                "team_69bbd7b40623e",
+                "team_69bbd7b40623f",
+                "team_69bbd7b406240"
+            ],
+            "matches": [
+                {
+                    "id": "m_69bbd7b406284",
+                    "type": "group",
+                    "group": "F",
+                    "round": "Jornada",
+                    "matchday": 1,
+                    "home_team_id": "team_69bbd7b40623d",
+                    "away_team_id": "team_69bbd7b40623e",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406285",
+                    "type": "group",
+                    "group": "F",
+                    "round": "Jornada",
+                    "matchday": 2,
+                    "home_team_id": "team_69bbd7b40623d",
+                    "away_team_id": "team_69bbd7b40623f",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406287",
+                    "type": "group",
+                    "group": "F",
+                    "round": "Jornada",
+                    "matchday": 3,
+                    "home_team_id": "team_69bbd7b40623d",
+                    "away_team_id": "team_69bbd7b406240",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406288",
+                    "type": "group",
+                    "group": "F",
+                    "round": "Jornada",
+                    "matchday": 4,
+                    "home_team_id": "team_69bbd7b40623e",
+                    "away_team_id": "team_69bbd7b40623f",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b406289",
+                    "type": "group",
+                    "group": "F",
+                    "round": "Jornada",
+                    "matchday": 5,
+                    "home_team_id": "team_69bbd7b40623e",
+                    "away_team_id": "team_69bbd7b406240",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                },
+                {
+                    "id": "m_69bbd7b40628a",
+                    "type": "group",
+                    "group": "F",
+                    "round": "Jornada",
+                    "matchday": 6,
+                    "home_team_id": "team_69bbd7b40623f",
+                    "away_team_id": "team_69bbd7b406240",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false
+                }
+            ]
+        }
+    ],
+    "knockout": [
+        {
+            "name": "Oitavos de final",
+            "matches": [
+                {
+                    "id": "k_69bbd7b40629e",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "1A",
+                    "seed_away": "2A",
+                    "home_team_id": "team_69bbd7b406221",
+                    "away_team_id": "team_69bbd7b40622a",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a1",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "1B",
+                    "seed_away": "2B",
+                    "home_team_id": "team_69bbd7b40622b",
+                    "away_team_id": "team_69bbd7b40622c",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a2",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "1C",
+                    "seed_away": "2C",
+                    "home_team_id": "team_69bbd7b406230",
+                    "away_team_id": "team_69bbd7b406231",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a4",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "1D",
+                    "seed_away": "2D",
+                    "home_team_id": "team_69bbd7b406233",
+                    "away_team_id": "team_69bbd7b406234",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a5",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "1E",
+                    "seed_away": "2E",
+                    "home_team_id": "team_69bbd7b406237",
+                    "away_team_id": "team_69bbd7b40623a",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a6",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "1F",
+                    "seed_away": "2F",
+                    "home_team_id": "team_69bbd7b40623d",
+                    "away_team_id": "team_69bbd7b40623e",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a7",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "3A*",
+                    "seed_away": "3B*",
+                    "home_team_id": "team_69bbd7b40622d",
+                    "away_team_id": "team_69bbd7b406232",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062a8",
+                    "type": "knockout",
+                    "round": "Oitavos de final",
+                    "seed_home": "3C*",
+                    "seed_away": "3D*",
+                    "home_team_id": "team_69bbd7b406235",
+                    "away_team_id": "team_69bbd7b40623b",
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                }
+            ]
+        },
+        {
+            "name": "Quartos de final",
+            "matches": [
+                {
+                    "id": "k_69bbd7b4062ab",
+                    "type": "knockout",
+                    "round": "Quartos de final",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062ad",
+                    "type": "knockout",
+                    "round": "Quartos de final",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062ae",
+                    "type": "knockout",
+                    "round": "Quartos de final",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062af",
+                    "type": "knockout",
+                    "round": "Quartos de final",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                }
+            ]
+        },
+        {
+            "name": "Meias-finais",
+            "matches": [
+                {
+                    "id": "k_69bbd7b4062b1",
+                    "type": "knockout",
+                    "round": "Meias-finais",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                },
+                {
+                    "id": "k_69bbd7b4062b2",
+                    "type": "knockout",
+                    "round": "Meias-finais",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                }
+            ]
+        },
+        {
+            "name": "Final",
+            "matches": [
+                {
+                    "id": "k_69bbd7b4062b4",
+                    "type": "knockout",
+                    "round": "Final",
+                    "seed_home": null,
+                    "seed_away": null,
+                    "home_team_id": null,
+                    "away_team_id": null,
+                    "home_score": null,
+                    "away_score": null,
+                    "played": false,
+                    "winner_team_id": null
+                }
+            ]
+        }
+    ]
+}
